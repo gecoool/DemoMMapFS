@@ -1,0 +1,11 @@
+{
+    "name": "mmapx-demo",
+    "version": "1.0.0",
+    "description": "Minimal demo of mmapx Node.js addon",
+    "main": "demo.js",
+    "scripts": {
+        "start": "node demo.js"
+    },
+    "author": "Your Name",
+    "license": "MIT"
+}
